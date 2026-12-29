@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "node --env-file=.env --watch src/index.ts",
+    "seed": "node --env-file=.env src/database/seed/seed-cli.ts",
     "validate:spoonacular": "node --env-file=.env scripts/validate-spoonacular.js",
     "test": "node --env-file=.env.test --test --test-concurrency=1 tests/",
     "typecheck": "tsc -p .",
